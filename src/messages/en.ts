@@ -20,6 +20,7 @@ export const en: Messages = {
     photoAlt: "Piotr Wesołowski",
 
     experienceTitle: "Experience",
+    companiesLabel: "Companies I have worked for",
     experience: [
       {
         when: "Now",
@@ -34,7 +35,7 @@ export const en: Messages = {
       {
         when: "Since 2010",
         title: "Software engineer · Programmer",
-        text: "Backend in Java and Node.js, TypeScript, frontend and PWAs. AWS cloud and EU-based servers (OVH).",
+        text: "Backend in Java and Node.js, TypeScript, frontend and PWAs. AWS cloud and EU-based servers (OVH). Payment systems and payment gateways.",
       },
     ],
 

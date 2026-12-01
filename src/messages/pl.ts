@@ -21,6 +21,7 @@ export const pl = {
     photoAlt: "Piotr Wesołowski",
 
     experienceTitle: "Doświadczenie",
+    companiesLabel: "Pracowałem m.in. dla",
     experience: [
       {
         when: "Dziś",
@@ -35,7 +36,7 @@ export const pl = {
       {
         when: "Od 2010",
         title: "Software engineer · Programista",
-        text: "Backend w Javie i Node.js, TypeScript, frontend i aplikacje PWA. Chmura AWS i serwery w UE (OVH).",
+        text: "Backend w Javie i Node.js, TypeScript, frontend i aplikacje PWA. Chmura AWS i serwery w UE (OVH). Systemy płatności i bramki płatnicze.",
       },
     ],
 

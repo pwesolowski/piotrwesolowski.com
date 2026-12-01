@@ -2,6 +2,7 @@ import { ArrowUpRight, CalendarDays, Download, Mail, Phone } from "lucide-react"
 import type { Metadata } from "next";
 import Image from "next/image";
 
+import { CompanyMarquee } from "@/components/home/company-marquee";
 import { Button } from "@/components/ui/button";
 import { siteConfig, socialLinks } from "@/config/site";
 import { resolveLocale, type LocaleParams } from "@/i18n/params";
@@ -103,6 +104,8 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
         <h2 id="experience-title" className="text-[28px] leading-[1.14] font-semibold tracking-[-0.02em]">
           {t.experienceTitle}
         </h2>
+
+        <CompanyMarquee label={t.companiesLabel} />
         <ol className="relative space-y-8 border-l border-border pl-6">
           {t.experience.map((item) => (
             <li key={item.title} className="relative">
