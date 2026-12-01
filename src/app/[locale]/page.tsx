@@ -1,8 +1,8 @@
 import { ArrowUpRight, CalendarDays, Download, Mail, Phone } from "lucide-react";
 import type { Metadata } from "next";
-import Image from "next/image";
 
 import { CompanyMarquee } from "@/components/home/company-marquee";
+import { OrbitPortrait } from "@/components/home/orbit-portrait";
 import { TechMarquee } from "@/components/home/tech-marquee";
 import { Button } from "@/components/ui/button";
 import { siteConfig, socialLinks } from "@/config/site";
@@ -27,18 +27,11 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
   ];
 
   return (
-    <div className="mx-auto w-full max-w-2xl space-y-16 px-4 pt-6 pb-16 sm:px-6 sm:pt-12 sm:pb-24">
+    <div className="mx-auto w-full max-w-2xl space-y-16 overflow-x-clip px-4 pt-6 pb-16 sm:px-6 sm:pt-12 sm:pb-24">
       {/* Identity */}
       <header className="reveal flex flex-col items-center text-center">
-        <Image
-          src="/profilePhoto.jpeg"
-          alt={t.photoAlt}
-          width={160}
-          height={160}
-          loading="eager"
-          className="size-32 rounded-full object-cover shadow-xl shadow-black/10 ring-4 ring-background sm:size-40"
-        />
-        <h1 className="mt-8 text-[40px] leading-[1.1] font-semibold tracking-[-0.025em] text-balance sm:text-[64px] sm:leading-[1.06]">{siteConfig.name}</h1>
+        <OrbitPortrait inner={t.orbit.inner} outer={t.orbit.outer} src="/profilePhoto.jpeg" alt={t.photoAlt} />
+        <h1 className="mt-6 text-[40px] leading-[1.1] font-semibold tracking-[-0.025em] text-balance sm:text-[64px] sm:leading-[1.06]">{siteConfig.name}</h1>
         <p className="mt-3 text-[21px] leading-[1.2] font-semibold tracking-[-0.01em] text-primary-text sm:text-[24px]">{siteConfig.role}</p>
         <p className="mt-5 max-w-lg text-[17px] leading-[1.47] text-muted-foreground text-pretty sm:text-[19px] sm:leading-[1.42]">{t.intro}</p>
 

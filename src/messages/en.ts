@@ -18,6 +18,8 @@ export const en: Messages = {
     intro:
       "Programmer and software engineer since 2010. Today I combine software engineering with AI — from a business problem to a working product.",
     photoAlt: "Piotr Wesołowski",
+    /** etykiety na orbitach wokół zdjęcia */
+    orbit: { inner: ["LLM", "Java", "Claude", "Kotlin", "MCP"], outer: ["Agents", "React", "Skills", "SQL", "RAG", "Prompts"] },
 
     experienceTitle: "Experience",
     companiesLabel: "Companies I have worked for",

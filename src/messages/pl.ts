@@ -19,6 +19,8 @@ export const pl = {
     intro:
       "Programista i software engineer od 2010 roku. Dziś łączę inżynierię oprogramowania z AI — od problemu biznesowego do działającego produktu.",
     photoAlt: "Piotr Wesołowski",
+    /** etykiety na orbitach wokół zdjęcia */
+    orbit: { inner: ["LLM", "Java", "Claude", "Kotlin", "MCP"], outer: ["Agenci", "React", "Skills", "SQL", "RAG", "Prompty"] },
 
     experienceTitle: "Doświadczenie",
     companiesLabel: "Pracowałem m.in. dla",
