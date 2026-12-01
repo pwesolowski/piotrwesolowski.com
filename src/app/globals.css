@@ -159,3 +159,24 @@
     display: none;
   }
 }
+
+/* Paski technologii: drugi jedzie w przeciwną stronę, chip świeci kolorem marki. */
+.tech-chip {
+  transition:
+    transform 0.3s cubic-bezier(0.3, 1.5, 0.5, 1),
+    box-shadow 0.3s ease;
+}
+
+.tech-chip:hover {
+  transform: translateY(-3px) scale(1.06);
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--brand) 60%, transparent),
+    0 8px 24px -8px color-mix(in oklab, var(--brand) 60%, transparent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .marquee-track[data-reverse] {
+    animation-direction: reverse;
+    animation-duration: 44s;
+  }
+}

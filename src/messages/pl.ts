@@ -40,8 +40,7 @@ export const pl = {
       },
     ],
 
-    stackLabel: "Technologie",
-    stack: ["Java", "Node.js", "TypeScript", "AWS", "OVH", "PWA", "Claude", "MCP"],
+    stackLabel: "Technologie, z którymi pracuję",
 
     contactTitle: "Kontakt",
     phoneLabel: "Telefon",

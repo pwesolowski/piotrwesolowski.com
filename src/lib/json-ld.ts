@@ -1,3 +1,4 @@
+import { techLogos } from "@/components/home/tech-logos-data";
 import { sameAs, siteConfig } from "@/config/site";
 import { href, type Locale } from "@/i18n/routes";
 import { getMessages } from "@/messages";
@@ -19,7 +20,7 @@ export function siteJsonLd(locale: Locale) {
     image: absoluteUrl("/profilePhoto.jpeg"),
     email: `mailto:${siteConfig.email}`,
     telephone: siteConfig.phone,
-    knowsAbout: t.card.stack,
+    knowsAbout: [...techLogos.map((l) => l.name), "AWS"],
     sameAs,
   };
 }

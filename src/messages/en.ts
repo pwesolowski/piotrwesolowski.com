@@ -39,8 +39,7 @@ export const en: Messages = {
       },
     ],
 
-    stackLabel: "Tech",
-    stack: ["Java", "Node.js", "TypeScript", "AWS", "OVH", "PWA", "Claude", "MCP"],
+    stackLabel: "Technologies I work with",
 
     contactTitle: "Contact",
     phoneLabel: "Phone",

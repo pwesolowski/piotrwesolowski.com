@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 import { CompanyMarquee } from "@/components/home/company-marquee";
+import { TechMarquee } from "@/components/home/tech-marquee";
 import { Button } from "@/components/ui/button";
 import { siteConfig, socialLinks } from "@/config/site";
 import { resolveLocale, type LocaleParams } from "@/i18n/params";
@@ -106,6 +107,8 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
         </h2>
 
         <CompanyMarquee label={t.companiesLabel} />
+        <TechMarquee label={t.stackLabel} />
+
         <ol className="relative space-y-8 border-l border-border pl-6">
           {t.experience.map((item) => (
             <li key={item.title} className="relative">
@@ -121,17 +124,6 @@ export default async function HomePage({ params }: { params: LocaleParams }) {
             </li>
           ))}
         </ol>
-
-        <div className="space-y-3">
-          <h3 className="sr-only">{t.stackLabel}</h3>
-          <ul className="flex flex-wrap gap-2">
-            {t.stack.map((tech) => (
-              <li key={tech} className="rounded-full bg-muted px-3 py-1 text-[14px] font-medium">
-                {tech}
-              </li>
-            ))}
-          </ul>
-        </div>
       </section>
     </div>
   );
